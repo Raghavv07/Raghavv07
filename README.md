@@ -65,19 +65,6 @@
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Raghavv07&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;title_color=A371F7&amp;icon_color=79C0FF&amp;text_color=C9D1D9&amp;bg_color=0D1117" alt="Raghav's GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=Raghavv07&amp;hide_border=true&amp;background=0D1117&amp;stroke=A371F7&amp;ring=A371F7&amp;fire=FF7B72&amp;currStreakLabel=A371F7&amp;currStreakNum=FFFFFF&amp;sideLabels=C9D1D9&amp;sideNums=FFFFFF" alt="Raghav's streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raghavv07&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;title_color=A371F7&amp;text_color=C9D1D9&amp;bg_color=0D1117" alt="Top languages" />
-</p>
-
----
-
 ## Featured Projects
 
 <p align="center">
