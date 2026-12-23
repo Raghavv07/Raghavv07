@@ -22,7 +22,7 @@ jobs:
           github_user_name: Raghavv07
           github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
-            dist/github-snake.svg
+            dist/snake.svg
       - uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
